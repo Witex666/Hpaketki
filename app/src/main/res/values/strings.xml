@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Заметки</string>
+    <string name="add_note">Добавить заметку</string>
+    <string name="edit_note">Редактировать заметку</string>
+    <string name="save">Сохранить</string>
+    <string name="delete">Удалить</string>
+    <string name="delete_all">Удалить все</string>
+    <string name="title">Заголовок</string>
+    <string name="content">Содержание</string>
+    <string name="empty_notes">Нет заметок. Нажмите + чтобы добавить новую.</string>
+    <string name="search_hint">Поиск заметок...</string>
+    <string name="no_notes">Нет заметок</string>
+    <string name="add_first_note">Нажмите + чтобы добавить первую заметку</string>
+</resources>

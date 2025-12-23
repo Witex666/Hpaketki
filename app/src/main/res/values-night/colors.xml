@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Темные версии цветов -->
+    <color name="background_light">#FF121212</color>
+    <color name="surface_color">#FF1E1E1E</color>
+    <color name="surface_variant">#FF2C2C2C</color>
+    <color name="on_surface">#FFFFFFFF</color>
+    <color name="on_surface_variant">#FFB3B3B3</color>
+    
+    <!-- Темные версии для заметок (более темные оттенки) -->
+    <color name="note_color_1">#FF1E3A5F</color>
+    <color name="note_color_2">#FF2D1B3D</color>
+    <color name="note_color_3">#FF1B3D1B</color>
+    <color name="note_color_4">#FF4A2C1A</color>
+    <color name="note_color_5">#FF2C2C2C</color>
+    <color name="note_color_6">#FF3D1B2D</color>
+    
+    <!-- Bottom Navigation для темной темы -->
+    <color name="bottom_nav_selected">#FF9D7AFF</color>
+    <color name="bottom_nav_unselected">#FF9E9E9E</color>
+</resources>
+
